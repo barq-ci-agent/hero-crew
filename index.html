@@ -211,9 +211,9 @@
 <body>
 <header class="hero">
   <div class="wrap">
-    <span class="kicker"><span class="live"></span> <span id="kickerText">شغالين دلوقتي على قناة @mheroox</span></span>
-    <h1>سبعة موظفين،<br><em>قناة واحدة</em>، وشغل بيطلع كل يوم.</h1>
-    <p class="lede">كل واحد فيهم على شغلة واحدة بس: واحد يصطاد الترند، واحد يكتب، واحد يسجّل، واحد يركّب، واحد يعمل الغلاف، واحد ينشر، وواحد يقرا الأرقام. تحت كل كارت آخر حاجة سلّمها فعلًا.</p>
+    <span class="kicker"><span class="live"></span> <span id="kickerText">أدوار الشغل على قناة @mheroox</span></span>
+    <h1>سبعة أدوار،<br><em>قناة واحدة</em>، وشغل بيطلع كل دورة.</h1>
+    <p class="lede">كل دور فيه شغلة واحدة بس: دور يصطاد الترند، ودور يكتب، ودور يسجّل، ودور يركّب، ودور يعمل الغلاف، ودور ينشر، ودور يقرا الأرقام. تحت كل كارت آخر مخرج طلع من الدورة الحالية.</p>
     <div class="stats" id="stats"></div>
   </div>
 </header>
@@ -288,10 +288,10 @@ async function boot(){
     stat(d.channel.subs, 'مشترك'),
     stat(String(d.channel.videos), 'فيديو على القناة'),
     stat(d.channel.last_publish.replace('١٧ ديسمبر · ',''), 'آخر نشر', true),
-    stat(String(d.team.length), 'موظف شغال')
+    stat(String(d.team.length), 'أدوار في الدورة')
   );
 
-  document.getElementById('teamHint').textContent = `آخر شغل: ${d.updated_label}`;
+  document.getElementById('teamHint').textContent = `آخر دورة: ${d.updated_label}`;
 
   const grid = document.getElementById('grid');
   d.team.forEach((m,i)=>{
@@ -307,7 +307,7 @@ async function boot(){
     c.append(el('div','sep'));
 
     const dblock = el('div','');
-    dblock.append(el('div','lbl','آخر شغل سلّمه'));
+    dblock.append(el('div','lbl','آخر مخرج في الدورة'));
     dblock.append(el('p','deliver', m.last_title));
     dblock.append(el('p','deliver-body', m.last_body));
     if(m.quote) dblock.append(el('p','quote', m.quote));
@@ -339,7 +339,7 @@ async function boot(){
     }
     c.append(dblock);
     c.append(el('span','tag', m.tag));
-    c.append(el('div','foot', `<span>آخر تحديث: ${m.time}</span><span>${m.n} / ${String(d.team.length).padStart(2,'0')}</span>`));
+    c.append(el('div','foot', `<span>وقت المخرج: ${m.time}</span><span>${m.n} / ${String(d.team.length).padStart(2,'0')}</span>`));
     grid.append(c);
   });
 
