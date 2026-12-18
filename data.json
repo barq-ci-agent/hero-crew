@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T06:45:00+02:00",
- "updated_label": "١٨ ديسمبر · ٦:٤٥ ص",
+ "updated": "2026-12-18T14:25:00+02:00",
+ "updated_label": "١٨ ديسمبر · ٢:٢٥م",
  "channel": {
   "name": "M HERO – هيرو",
   "handle": "@mheroox",
@@ -84,13 +84,13 @@
    "role": "النشر والجدولة",
    "job": "بينشر على @mheroox في ميعاده، ويتأكد إن الفيديو علني وشغال.",
    "status": "waiting",
-   "status_label": "مستني إشارة",
-   "time": "—",
-   "last_title": "آخر نشر: Call of Duty War on Christmas",
-   "last_body": "نزل ١٧ ديسمبر ٨:٠٠م على @mheroox، واتأكد إنه علني. الفيديو الطويل الجديد جاهز كملف ومستني ميعاد النشر.",
+   "status_label": "ميعاد ٢م عدّى",
+   "time": "٢:٢٥م",
+   "last_title": "مفيش فيديو نزل الساعة ٢",
+   "last_body": "آخر فيديو على القناة لسه بتاع ١٧ ديسمبر ٨:٠٠م. ميعاد ٢م النهاردة عدّى من غير نشر، والقناة لسه ٣١ فيديو. الشورت والفيديو الأفقي جاهزين كملفات ومستنيين إشارة محمد.",
    "link": "https://www.youtube.com/shorts/fNgiZY0hjCs",
    "link_label": "شوف الفيديو اللي نزل",
-   "tag": "٢م و٨م شورتس"
+   "tag": "مستني موافقة"
   },
   {
    "n": "07",
@@ -98,21 +98,21 @@
    "job": "بيقرا أرقام الاستوديو كل يوم ويقول إيه اللي نجح وإيه اللي وقع.",
    "status": "working",
    "status_label": "آخر دور في الدورة",
-   "time": "دلوقتي",
-   "last_title": "تقرير آخر ٧ فيديوهات",
-   "last_body": "أعلى فيديو: Minecraft Deep Freeze بـ ٩٩٨ مشاهدة. أقل واحد: Halo Firefight بـ ٥٢. متوسط آخر ٧ فيديوهات ٣٤٠ مشاهدة، وGTA 6 لسه أقوى موضوع على القناة.",
+   "time": "٢:٢٥م",
+   "last_title": "تقرير آخر ٧ فيديوهات (٢٥ دقيقة بعد ميعاد ٢م)",
+   "last_body": "أعلى فيديو: Minecraft Deep Freeze بـ ١٠٣٠ مشاهدة (+٣٢ من الصبح). أقل واحد: Halo Firefight بـ ٥٢. متوسط آخر ٧ فيديوهات ٣٦٧ مشاهدة. GTA 6 لسه أقوى موضوع على القناة، ومفيش فيديو جديد اتحرك الرقم النهاردة.",
    "stats": [
     [
      "أعلى فيديو",
-     "٩٩٨"
+     "١٠٣٠"
     ],
     [
      "متوسط آخر ٧",
-     "٣٤٠"
+     "٣٦٧"
     ],
     [
      "آخر فيديو",
-     "٨٢"
+     "٨٤"
     ]
    ],
    "tag": "كل دورة"
@@ -122,7 +122,7 @@
   {
    "time": "٢:٠٠م",
    "label": "شورت",
-   "state": "مجدول",
+   "state": "مطلعش",
    "tone": "wait"
   },
   {
@@ -142,13 +142,13 @@
   {
    "id": "fNgiZY0hjCs",
    "title": "Call of Duty War on Christmas: Free Skins and Weapons",
-   "views": "٨٢",
+   "views": "٨٤",
    "when": "١٧ ديسمبر · ٨م"
   },
   {
    "id": "kxQn23v7MeM",
    "title": "Fortnite Winterfest 2026: 14 Free Gifts",
-   "views": "٣٥٤",
+   "views": "٥٠٤",
    "when": "١٧ ديسمبر · ٢م"
   },
   {
@@ -160,13 +160,13 @@
   {
    "id": "cTjjDgZhUgo",
    "title": "Minecraft Deep Freeze: Ice Caves and a New Zombie",
-   "views": "٩٩٨",
+   "views": "١٠٣٠",
    "when": "١٦ ديسمبر · ٢م"
   },
   {
    "id": "6aKjAiecssM",
    "title": "The Witcher 4: مليون Wishlist في أقل من يوم",
-   "views": "٩٨",
+   "views": "٩٩",
    "when": "١٥ ديسمبر · ٨م"
   },
   {
