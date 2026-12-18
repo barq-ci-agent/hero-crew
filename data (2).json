@@ -1,0 +1,179 @@
+{
+ "updated": "2026-12-18T06:45:00+02:00",
+ "updated_label": "١٨ ديسمبر · ٦:٤٥ ص",
+ "channel": {
+  "name": "M HERO – هيرو",
+  "handle": "@mheroox",
+  "url": "https://www.youtube.com/@mheroox",
+  "subs": "13.4K",
+  "videos": 31,
+  "last_publish": "١٧ ديسمبر · ٨:٠٠م",
+  "last_publish_url": "https://www.youtube.com/shorts/fNgiZY0hjCs"
+ },
+ "team": [
+  {
+   "n": "01",
+   "role": "صياد الترند",
+   "job": "بيلف على أخبار الجيمز كل صبح، ويختار المواضيع اللي ليها أرقام واسم كبير.",
+   "status": "done",
+   "status_label": "خلص النهاردة",
+   "time": "٦:٢٠ ص",
+   "last_title": "٣ مواضيع مرشحة، واختار واحد",
+   "last_body": "قارن بين ٣ أخبار النهاردة بالأرقام: رقم جينيس بتاع GTA 6، كلام سوني عن PS6، وموعد ميجا مان. اختار GTA 6 لأنه أعلى موضوع في القناة أصلًا (GTA 6 سبيد ران ١.٧ ألف).",
+   "items": [
+    "GTA 6 أكبر إطلاق في تاريخ أمريكا — ٧.١٤ مليار نوفمبر",
+    "سوني: مفيش استعجال على PS6",
+    "Mega Man Dual Override — ٢٣ أبريل ٢٠٢٧"
+   ],
+   "tag": "اختيار اليوم: GTA 6"
+  },
+  {
+   "n": "02",
+   "role": "كاتب السكربت والهوك",
+   "job": "بيكتب السكربت و٣ هوكات، ويقول أنهي واحد أقوى من أول فريم.",
+   "status": "done",
+   "status_label": "سلّم السكربت",
+   "time": "٦:٢٤ ص",
+   "last_title": "سكربت ٧ جمل + ٣ هوكات",
+   "last_body": "الهوك المختار: «GTA 6 مش بس كسر التوقعات… كسر رقم أمريكا كلها.» — ٦١ كلمة، ٣٩ ثانية بالصوت.",
+   "quote": "GTA 6 مش بس كسر التوقعات… كسر رقم أمريكا كلها.",
+   "tag": "٣ هوكات · ١ مختار"
+  },
+  {
+   "n": "03",
+   "role": "الصوت",
+   "job": "بيسجل الصوت بالمصري، وبيظبط النطق الإنجليزي للأسماء.",
+   "status": "done",
+   "status_label": "سلّم الصوت",
+   "time": "٦:٢٨ ص",
+   "last_title": "تسجيل ٣٩.٢ ثانية",
+   "last_body": "صوت Achird بالمصري، من غير أي إعادة تسجيل. اتقص على ١٢ جملة واتزامن معاهم المشاهد.",
+   "audio": true,
+   "tag": "WAV · 39.2s"
+  },
+  {
+   "n": "04",
+   "role": "المونتاج والتصميم",
+   "job": "بيرندر الفيديو: كروت الصور، حركة الشخصية، النص المحروق، والانتقالات.",
+   "status": "done",
+   "status_label": "سلّم الفيديو",
+   "time": "٦:٣٥ ص",
+   "last_title": "الفيديو الطويل الأول — ٤٦.٤ ثانية",
+   "last_body": "١٠٨٠×١٩٢٠ · ٧ مشاهد · عدّاد فلوس وبارين مقارنة · قطع وانتقالات فلاش · من غير موسيقى لحد ما التراك ييجي.",
+   "stills": [
+    "still-1.jpg",
+    "still-2.jpg",
+    "still-3.jpg"
+   ],
+   "tag": "MP4 · 46.4s"
+  },
+  {
+   "n": "05",
+   "role": "العنوان والثامنيل",
+   "job": "بيظبط العنوان مع فكرة الغلاف، عشان ميقولوش نفس الحاجة مرتين.",
+   "status": "done",
+   "status_label": "سلّم الغلاف",
+   "time": "٦:٣٦ ص",
+   "last_title": "ثامنيل + عنوان + ١٧ كلمة مفتاحية",
+   "last_body": "الغلاف بيقول «أكبر إطلاق في تاريخ أمريكا»، والعنوان بيضيف اللي الغلاف مش قايله: سوني مش مستعجلة على PS6.",
+   "thumb": "thumb-gta6.jpg",
+   "tag": "1280×720"
+  },
+  {
+   "n": "06",
+   "role": "النشر والجدولة",
+   "job": "بينشر على @mheroox في ميعاده، ويتأكد إن الفيديو علني وشغال.",
+   "status": "waiting",
+   "status_label": "مستني إشارة",
+   "time": "—",
+   "last_title": "آخر نشر: Call of Duty War on Christmas",
+   "last_body": "نزل ١٧ ديسمبر ٨:٠٠م على @mheroox، واتأكد إنه علني. الفيديو الطويل الجديد جاهز كملف ومستني ميعاد النشر.",
+   "link": "https://www.youtube.com/shorts/fNgiZY0hjCs",
+   "link_label": "شوف الفيديو اللي نزل",
+   "tag": "٢م و٨م شورتس"
+  },
+  {
+   "n": "07",
+   "role": "محلل الأرقام",
+   "job": "بيقرا أرقام الاستوديو كل يوم ويقول إيه اللي نجح وإيه اللي وقع.",
+   "status": "working",
+   "status_label": "بيقرا الأرقام",
+   "time": "دلوقتي",
+   "last_title": "تقرير آخر ٧ فيديوهات",
+   "last_body": "أعلى فيديو: Minecraft Deep Freeze بـ ٩٩٨ مشاهدة. أقل واحد: Halo Firefight بـ ٥٢. متوسط آخر ٧ فيديوهات ٣٤٠ مشاهدة، وGTA 6 لسه أقوى موضوع على القناة.",
+   "stats": [
+    [
+     "أعلى فيديو",
+     "٩٩٨"
+    ],
+    [
+     "متوسط آخر ٧",
+     "٣٤٠"
+    ],
+    [
+     "آخر فيديو",
+     "٨٢"
+    ]
+   ],
+   "tag": "تحديث كل يوم"
+  }
+ ],
+ "slots": [
+  {
+   "time": "٢:٠٠م",
+   "label": "شورت",
+   "state": "مجدول",
+   "tone": "wait"
+  },
+  {
+   "time": "٨:٠٠م",
+   "label": "شورت",
+   "state": "مجدول",
+   "tone": "wait"
+  },
+  {
+   "time": "ميعاد تالت",
+   "label": "الفيديو الطويل",
+   "state": "جاهز كملف",
+   "tone": "ready"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fNgiZY0hjCs",
+   "title": "Call of Duty War on Christmas: Free Skins and Weapons",
+   "views": "٨٢",
+   "when": "١٧ ديسمبر · ٨م"
+  },
+  {
+   "id": "kxQn23v7MeM",
+   "title": "Fortnite Winterfest 2026: 14 Free Gifts",
+   "views": "٣٥٤",
+   "when": "١٧ ديسمبر · ٢م"
+  },
+  {
+   "id": "4kDv3_QNCD8",
+   "title": "Halo Firefight is Back: 9 Game Modes + 10 Maps",
+   "views": "٥٢",
+   "when": "١٦ ديسمبر · ٨م"
+  },
+  {
+   "id": "cTjjDgZhUgo",
+   "title": "Minecraft Deep Freeze: Ice Caves and a New Zombie",
+   "views": "٩٩٨",
+   "when": "١٦ ديسمبر · ٢م"
+  },
+  {
+   "id": "6aKjAiecssM",
+   "title": "The Witcher 4: مليون Wishlist في أقل من يوم",
+   "views": "٩٨",
+   "when": "١٥ ديسمبر · ٨م"
+  },
+  {
+   "id": "rO_39UXnVG8",
+   "title": "Fortnite Reload: Doomsday Island is coming December 17",
+   "views": "٤٩١",
+   "when": "١٥ ديسمبر · ٢م"
+  }
+ ]
+}
