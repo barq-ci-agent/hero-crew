@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T14:25:00+02:00",
- "updated_label": "١٨ ديسمبر · ٢:٢٥م",
+ "updated": "2026-12-18T14:30:00+02:00",
+ "updated_label": "١٨ ديسمبر · ٢:٣٠م",
  "channel": {
   "name": "M HERO – هيرو",
   "handle": "@mheroox",
   "url": "https://www.youtube.com/@mheroox",
   "subs": "13.4K",
   "videos": 31,
-  "last_publish": "١٧ ديسمبر · ٨:٠٠م",
-  "last_publish_url": "https://www.youtube.com/shorts/fNgiZY0hjCs"
+  "last_publish": "١٨ ديسمبر · شورت GTA 6",
+  "last_publish_url": "https://www.youtube.com/shorts/jQskEUCsB50"
  },
  "team": [
   {
@@ -83,14 +83,14 @@
    "n": "06",
    "role": "النشر والجدولة",
    "job": "بينشر على @mheroox في ميعاده، ويتأكد إن الفيديو علني وشغال.",
-   "status": "waiting",
-   "status_label": "ميعاد ٢م عدّى",
-   "time": "٢:٢٥م",
-   "last_title": "مفيش فيديو نزل الساعة ٢",
-   "last_body": "آخر فيديو على القناة لسه بتاع ١٧ ديسمبر ٨:٠٠م. ميعاد ٢م النهاردة عدّى من غير نشر، والقناة لسه ٣١ فيديو. الشورت والفيديو الأفقي جاهزين كملفات ومستنيين إشارة محمد.",
-   "link": "https://www.youtube.com/shorts/fNgiZY0hjCs",
+   "status": "done",
+   "status_label": "نزل",
+   "time": "٢:٣٠م",
+   "last_title": "نزل شورت ٢م: GTA 6 سبيد ران",
+   "last_body": "الفيديو علني على @mheroox: «GTA 6: أول واحد خلّصها في ٢١ ساعة» — ٢٤ ثانية، ٠ مشاهدة لحد لحظة الفحص. اللينك اتفتح من بره الحساب وبيفتح عادي.",
+   "link": "https://www.youtube.com/shorts/jQskEUCsB50",
    "link_label": "شوف الفيديو اللي نزل",
-   "tag": "مستني موافقة"
+   "tag": "نزل ٢م"
   },
   {
    "n": "07",
@@ -98,9 +98,9 @@
    "job": "بيقرا أرقام الاستوديو كل يوم ويقول إيه اللي نجح وإيه اللي وقع.",
    "status": "working",
    "status_label": "آخر دور في الدورة",
-   "time": "٢:٢٥م",
-   "last_title": "تقرير آخر ٧ فيديوهات (٢٥ دقيقة بعد ميعاد ٢م)",
-   "last_body": "أعلى فيديو: Minecraft Deep Freeze بـ ١٠٣٠ مشاهدة (+٣٢ من الصبح). أقل واحد: Halo Firefight بـ ٥٢. متوسط آخر ٧ فيديوهات ٣٦٧ مشاهدة. GTA 6 لسه أقوى موضوع على القناة، ومفيش فيديو جديد اتحرك الرقم النهاردة.",
+   "time": "٢:٣٠م",
+   "last_title": "تقرير آخر ٧ فيديوهات",
+   "last_body": "أعلى فيديو: Minecraft Deep Freeze بـ ١٠٣٠ مشاهدة. أقل واحد: Halo Firefight بـ ٥٢. متوسط آخر ٧ فيديوهات ٣٢٣ مشاهدة. شورت النهاردة لسه ٠ مشاهدة (نزل قريب).",
    "stats": [
     [
      "أعلى فيديو",
@@ -108,11 +108,11 @@
     ],
     [
      "متوسط آخر ٧",
-     "٣٦٧"
+     "٣٢٣"
     ],
     [
      "آخر فيديو",
-     "٨٤"
+     "٠"
     ]
    ],
    "tag": "كل دورة"
@@ -122,8 +122,8 @@
   {
    "time": "٢:٠٠م",
    "label": "شورت",
-   "state": "مطلعش",
-   "tone": "wait"
+   "state": "نزل",
+   "tone": "ok"
   },
   {
    "time": "٨:٠٠م",
@@ -139,6 +139,12 @@
   }
  ],
  "videos": [
+  {
+   "id": "jQskEUCsB50",
+   "title": "GTA 6: أول واحد خلّصها في ٢١ ساعة",
+   "views": "٠",
+   "when": "١٨ ديسمبر"
+  },
   {
    "id": "fNgiZY0hjCs",
    "title": "Call of Duty War on Christmas: Free Skins and Weapons",
