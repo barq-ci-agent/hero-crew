@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T14:30:00+02:00",
- "updated_label": "١٨ ديسمبر · ٢:٣٠م",
+ "updated": "2026-12-18T20:25:00+02:00",
+ "updated_label": "١٨ ديسمبر · ٨:٢٥م",
  "channel": {
   "name": "M HERO – هيرو",
   "handle": "@mheroox",
   "url": "https://www.youtube.com/@mheroox",
   "subs": "13.4K",
-  "videos": 31,
-  "last_publish": "١٨ ديسمبر · شورت GTA 6",
-  "last_publish_url": "https://www.youtube.com/shorts/jQskEUCsB50"
+  "videos": 32,
+  "last_publish": "١٨ ديسمبر · ٨م",
+  "last_publish_url": "https://www.youtube.com/shorts/elPTDL71H1w"
  },
  "team": [
   {
@@ -84,13 +84,13 @@
    "role": "النشر والجدولة",
    "job": "بينشر على @mheroox في ميعاده، ويتأكد إن الفيديو علني وشغال.",
    "status": "done",
-   "status_label": "نزل",
-   "time": "٢:٣٠م",
-   "last_title": "نزل شورت ٢م: GTA 6 سبيد ران",
-   "last_body": "الفيديو علني على @mheroox: «GTA 6: أول واحد خلّصها في ٢١ ساعة» — ٢٤ ثانية، ٠ مشاهدة لحد لحظة الفحص. اللينك اتفتح من بره الحساب وبيفتح عادي.",
-   "link": "https://www.youtube.com/shorts/jQskEUCsB50",
-   "link_label": "شوف الفيديو اللي نزل",
-   "tag": "نزل ٢م"
+   "status_label": "نزل ٨م",
+   "time": "٨:٢٥م",
+   "last_title": "نزل شورت ٨م: Roblox",
+   "last_body": "«Roblox: إعلان ٥ ثواني قبل الألعاب المجانية» نزل ٧:٥٧م ووصل ٧ مشاهدات. أما شورت ٢م (GTA 6 سبيد ران) اللينك بتاعه شغال وعلني، بس مش ظاهر في القناة خالص و٠ مشاهدة بعد ١٠ ساعات — القناة ٣٢ فيديو ومش محسوب فيه.",
+   "link": "https://www.youtube.com/shorts/elPTDL71H1w",
+   "link_label": "شوف فيديو ٨م",
+   "tag": "٢م + ٨م"
   },
   {
    "n": "07",
@@ -98,21 +98,21 @@
    "job": "بيقرا أرقام الاستوديو كل يوم ويقول إيه اللي نجح وإيه اللي وقع.",
    "status": "working",
    "status_label": "آخر دور في الدورة",
-   "time": "٢:٣٠م",
-   "last_title": "تقرير آخر ٧ فيديوهات",
-   "last_body": "أعلى فيديو: Minecraft Deep Freeze بـ ١٠٣٠ مشاهدة. أقل واحد: Halo Firefight بـ ٥٢. متوسط آخر ٧ فيديوهات ٣٢٣ مشاهدة. شورت النهاردة لسه ٠ مشاهدة (نزل قريب).",
+   "time": "٨:٢٥م",
+   "last_title": "تقرير مساء ١٨ ديسمبر",
+   "last_body": "أعلى فيديو: Minecraft Deep Freeze ١٠٣١ مشاهدة. متوسط آخر ٧ فيديوهات ٣٥١. Call of Duty طلع من ٨٤ لـ١٢٠، وFortnite Winterfest من ٥٠٤ لـ٦٦١. Roblox الجديد ٧ مشاهدات في نص ساعة، وHalo واقف على ٥٢.",
    "stats": [
     [
      "أعلى فيديو",
-     "١٠٣٠"
+     "١٠٣١"
     ],
     [
      "متوسط آخر ٧",
-     "٣٢٣"
+     "٣٥١"
     ],
     [
      "آخر فيديو",
-     "٠"
+     "٧"
     ]
    ],
    "tag": "كل دورة"
@@ -122,14 +122,14 @@
   {
    "time": "٢:٠٠م",
    "label": "شورت",
-   "state": "نزل",
-   "tone": "ok"
+   "state": "نزل باللينك",
+   "tone": "wait"
   },
   {
    "time": "٨:٠٠م",
    "label": "شورت",
-   "state": "مجدول",
-   "tone": "wait"
+   "state": "نزل",
+   "tone": "ok"
   },
   {
    "time": "ميعاد تالت",
@@ -140,21 +140,21 @@
  ],
  "videos": [
   {
-   "id": "jQskEUCsB50",
-   "title": "GTA 6: أول واحد خلّصها في ٢١ ساعة",
-   "views": "٠",
-   "when": "١٨ ديسمبر"
+   "id": "elPTDL71H1w",
+   "title": "Roblox: إعلان ٥ ثواني قبل الألعاب المجانية",
+   "views": "٧",
+   "when": "١٨ ديسمبر · ٨م"
   },
   {
    "id": "fNgiZY0hjCs",
    "title": "Call of Duty War on Christmas: Free Skins and Weapons",
-   "views": "٨٤",
+   "views": "١٢٠",
    "when": "١٧ ديسمبر · ٨م"
   },
   {
    "id": "kxQn23v7MeM",
    "title": "Fortnite Winterfest 2026: 14 Free Gifts",
-   "views": "٥٠٤",
+   "views": "٦٦١",
    "when": "١٧ ديسمبر · ٢م"
   },
   {
@@ -166,13 +166,13 @@
   {
    "id": "cTjjDgZhUgo",
    "title": "Minecraft Deep Freeze: Ice Caves and a New Zombie",
-   "views": "١٠٣٠",
+   "views": "١٠٣١",
    "when": "١٦ ديسمبر · ٢م"
   },
   {
    "id": "6aKjAiecssM",
    "title": "The Witcher 4: مليون Wishlist في أقل من يوم",
-   "views": "٩٩",
+   "views": "١٠٢",
    "when": "١٥ ديسمبر · ٨م"
   },
   {
